@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/whyisomi/secret-scanner/actions/workflows/test.yml/badge.svg)](https://github.com/whyisomi/secret-scanner/actions/workflows/test.yml)
 
-![Пример вывода SecretScanner](docs/terminal.png)
+![Пример вывода SecretScanner](docs/demo.gif)
 
 
 Лёгкая версия «gitleaks на минималках»: находит случайно закоммиченные ключи, токены
